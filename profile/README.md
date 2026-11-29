@@ -5,10 +5,5 @@
   </picture>
 </p>
 
-<p align="center"><b>Privacy, calmly designed.</b></p>
-
-<p align="center">
-Nolu builds encrypted services: no tracking, end-to-end encrypted.
-</p>
 
 <br>
