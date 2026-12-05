@@ -4,7 +4,3 @@
     <img src="nolu-logo-light.svg" alt="Nolu" width="300">
   </picture>
 </p>
-
-<p align="center">
-Org for my vibecoded sideprojects
-</p>
